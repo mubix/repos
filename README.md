@@ -19,12 +19,13 @@ This is just a list of repositories I tend to find useful or interesting... Not 
 ## Recon
 
 ### External
-- https://github.com/OWASP/Amass
+- https://github.com/owasp-amass/amass
 
 ### OSINT
 - LinkedIn Intel - https://github.com/vysecurity/LinkedInt
 - WeakestLink (LinkedIn) - https://github.com/shellfarmer/WeakestLink
 - Gather Contacts (Google) - https://github.com/clr2of8/GatherContacts
+- Xquik - https://github.com/Xquik-dev/x-twitter-scraper
 
 ### Internal
 - https://github.com/rvrsh3ll/eavesarp (Watches ARP for inter-IP communication)
